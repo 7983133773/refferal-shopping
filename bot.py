@@ -1009,7 +1009,7 @@ def process_num_info_lookup(message):
         return
     bot.send_chat_action(message.chat.id, 'typing')
     try:
-        url = f"https://shuruuu-api.vercel.app/num_info?key=@GOD_AYUSH&query={query}"
+        url = f"https://shuruuuapi.in/num_info?key=Ayushbrother🩷&query={query}"
         res = requests.get(url, timeout=10)
         data = res.json()
         if isinstance(data, dict):
