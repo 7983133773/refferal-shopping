@@ -1124,7 +1124,7 @@ def process_tg_info_lookup(message):
         return
     bot.send_chat_action(message.chat.id, 'typing')
     try:
-        url = f"http://shuruuu-api.vercel.app/tg_info?key=Ayuushbhaii&query={query}"
+        url = f"http://shuruuuapi.in/tg_info?key=Ayuushbhaii&query={query}"
         res = requests.get(url, timeout=15)
         data = res.json()
         data = _clean_api_credits(data)
