@@ -1,0 +1,8 @@
+PyTelegramBotAPI
+Flask
+gunicorn
+requests
+Pillow
+qrcode
+reportlab
+psycopg2-binary
